@@ -1,5 +1,5 @@
 {
-  "address": "0xcec2647a39c484a95cc174927734339c0f3fb8c2",
+  "address": "0x68952fed36e5d0860c904253ee48275fe6aa2c36",
   "abi": [
     {
       "inputs": [
@@ -170,15 +170,16 @@
     },
     "version": 1
   },
-  "argsData": "0x0000000000000000000000000007cae8b05648249e595e0295f44d39d7b655e6",
+  "argsData": "0x0000000000000000000000009ac6ab1e5d76a80ec2cf18ce6333d903d62a03b5",
   "transaction": {
-    "hash": "0xf4599bb9697e1700e2c09b36d777e64853c7f638240c54b8f2b6f1273f1005c5",
-    "nonce": "0x10",
+    "hash": "0xdde8d31646a6290a1ef8d76ee7315244213a3d4a461a3a4dbd935312923f7237",
+    "nonce": "0x15",
     "origin": "0x04e8159f62dc9233288e9f09c9c3571f3b5fc6f2"
   },
   "receipt": {
-    "blockHash": "0x069aee90efa427f6a20103174d746b04ff807da70cdbb1150d40575ded885eed",
-    "blockNumber": "0xbaa56b",
-    "transactionIndex": "0x8"
-  }
+    "blockHash": "0xb6781c527f4f895e2030ef0867a67093e631006c87208dfaf71978581d6854ee",
+    "blockNumber": "0xbab0d7",
+    "transactionIndex": "0x14"
+  },
+  "numDeployments": 2
 }

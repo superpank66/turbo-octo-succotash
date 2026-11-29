@@ -7,7 +7,7 @@ import { GenericContractsDeclaration } from "~~/utils/scaffold-eth/contract";
 const deployedContracts = {
   11155111: {
     Decider: {
-      address: "0xcec2647a39c484a95cc174927734339c0f3fb8c2",
+      address: "0x68952fed36e5d0860c904253ee48275fe6aa2c36",
       abi: [
         {
           inputs: [
@@ -102,7 +102,7 @@ const deployedContracts = {
         },
       ],
       inheritedFunctions: {},
-      deployedOnBlock: 12232043,
+      deployedOnBlock: 12234967,
     },
     ORA: {
       address: "0x2be91c930d7f520d0042881a72751c97bc72526a",
@@ -635,7 +635,7 @@ const deployedContracts = {
       deployedOnBlock: 12232039,
     },
     OptimisticOracle: {
-      address: "0x0007cae8b05648249e595e0295f44d39d7b655e6",
+      address: "0x9ac6ab1e5d76a80ec2cf18ce6333d903d62a03b5",
       abi: [
         {
           inputs: [
@@ -1272,7 +1272,7 @@ const deployedContracts = {
         },
       ],
       inheritedFunctions: {},
-      deployedOnBlock: 12232042,
+      deployedOnBlock: 12234966,
     },
     StakingOracle: {
       address: "0x4bfdc9ccb8cf442b33bfc28bee58d18cfcd1aa3e",

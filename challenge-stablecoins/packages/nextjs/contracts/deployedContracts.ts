@@ -7,7 +7,7 @@ import { GenericContractsDeclaration } from "~~/utils/scaffold-eth/contract";
 const deployedContracts = {
   11155111: {
     DEX: {
-      address: "0x35ace268960e5f29be4341b8a1d5dcfaa034e0b4",
+      address: "0x30d5f0ca19a5c6f20419661503466ee934e7da10",
       abi: [
         {
           inputs: [
@@ -312,10 +312,10 @@ const deployedContracts = {
         },
       ],
       inheritedFunctions: {},
-      deployedOnBlock: 12128177,
+      deployedOnBlock: 12235037,
     },
     MyUSD: {
-      address: "0xb8a9bd95ac67f451c5ad89358151e829b0024f51",
+      address: "0xe1f6790211f31a5ef4e3ba1edb4a4466b0bc9b8a",
       abi: [
         {
           inputs: [
@@ -828,10 +828,10 @@ const deployedContracts = {
         renounceOwnership: "npm/@openzeppelin/contracts@5.7.0/access/Ownable.sol",
         transferOwnership: "npm/@openzeppelin/contracts@5.7.0/access/Ownable.sol",
       },
-      deployedOnBlock: 12128176,
+      deployedOnBlock: 12235036,
     },
     MyUSDEngine: {
-      address: "0xb3f88092cb6e7db246b67657210e60f0eca2914d",
+      address: "0xd3f4191953b8fd36e184cbbc59a997bdfcfa4bc7",
       abi: [
         {
           inputs: [
@@ -1372,10 +1372,10 @@ const deployedContracts = {
         renounceOwnership: "npm/@openzeppelin/contracts@5.7.0/access/Ownable.sol",
         transferOwnership: "npm/@openzeppelin/contracts@5.7.0/access/Ownable.sol",
       },
-      deployedOnBlock: 12128180,
+      deployedOnBlock: 12235040,
     },
     MyUSDStaking: {
-      address: "0x9fb59dde20b31bf1e9dd65e49913ec4d33739da3",
+      address: "0x83cce3b4fd4cd46790534488af566a774580b1f6",
       abi: [
         {
           inputs: [
@@ -1754,10 +1754,10 @@ const deployedContracts = {
         renounceOwnership: "npm/@openzeppelin/contracts@5.7.0/access/Ownable.sol",
         transferOwnership: "npm/@openzeppelin/contracts@5.7.0/access/Ownable.sol",
       },
-      deployedOnBlock: 12128179,
+      deployedOnBlock: 12235039,
     },
     Oracle: {
-      address: "0xfd3b2ee11e312b0f56602c376f03a7362328bd4d",
+      address: "0xea1de77aea5b76a24e754f222b747540757ba588",
       abi: [
         {
           inputs: [
@@ -1829,10 +1829,10 @@ const deployedContracts = {
         },
       ],
       inheritedFunctions: {},
-      deployedOnBlock: 12128178,
+      deployedOnBlock: 12235038,
     },
     RateController: {
-      address: "0x57455b2e06b426ea12f62c2f7bc815236648259a",
+      address: "0x3ac8b1cab20ff707da28329e1dfcfb73b48595b6",
       abi: [
         {
           inputs: [
@@ -1888,7 +1888,7 @@ const deployedContracts = {
         },
       ],
       inheritedFunctions: {},
-      deployedOnBlock: 12128175,
+      deployedOnBlock: 12235035,
     },
   },
 } as const;

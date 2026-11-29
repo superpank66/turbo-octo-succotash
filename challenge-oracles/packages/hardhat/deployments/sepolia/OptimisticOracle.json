@@ -1,5 +1,5 @@
 {
-  "address": "0x0007cae8b05648249e595e0295f44d39d7b655e6",
+  "address": "0x9ac6ab1e5d76a80ec2cf18ce6333d903d62a03b5",
   "abi": [
     {
       "inputs": [
@@ -850,15 +850,16 @@
     "methods": {},
     "version": 1
   },
-  "argsData": "0x000000000000000000000000cec2647a39c484a95cc174927734339c0f3fb8c2",
+  "argsData": "0x00000000000000000000000068952fed36e5d0860c904253ee48275fe6aa2c36",
   "transaction": {
-    "hash": "0xcbde05a4588c87c41fe247f42294c1b92b670b1befa43caa9b17873530898151",
-    "nonce": "0xf",
+    "hash": "0xb9601fe8cbc0c3577a98992858effefe3a34378678a81a332b39dc50343647e1",
+    "nonce": "0x14",
     "origin": "0x04e8159f62dc9233288e9f09c9c3571f3b5fc6f2"
   },
   "receipt": {
-    "blockHash": "0x1895c34bb93d3eaa1c3d46b269e14d9eef08b3c15f44e17561dea57e573a4ed7",
-    "blockNumber": "0xbaa56a",
-    "transactionIndex": "0x25"
-  }
+    "blockHash": "0x162497779eca378ee3a5b6d9ef855a4bc82b038aa8a847606b8bafa7d2834797",
+    "blockNumber": "0xbab0d6",
+    "transactionIndex": "0x66"
+  },
+  "numDeployments": 2
 }
